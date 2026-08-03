@@ -2,17 +2,17 @@
 
 ## Diploma in Computer Science & Technology
 
-**Semester:** 5th Semester
+**Semester:** 5th
 
 **Subject:** Project Work-I
 
 ## Project Description
 
-A responsive weather application that provides real-time weather information using the OpenWeatherMap API.
+A responsive weather application that provides real-time weather info, build using the OpenWeatherMap API.
 
 ## Features
 
-- Search weather by entering city name
+- Get weather by entering city name
 - Current temperature
 - Humidity
 - Weather description
@@ -21,8 +21,8 @@ A responsive weather application that provides real-time weather information usi
 
 ## Technologies
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - OpenWeatherMap API
 
